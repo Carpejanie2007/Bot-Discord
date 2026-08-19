@@ -38,6 +38,6 @@ async def ola(ctx):
 @bot.command()
 async def janela(ctx:commands.Context):
     nome = ctx.author.mention
-    await ctx.reply(f"NÃO PODE GÍRIAS, {nome}! VOCÊS ESTÃO SENDO AVALIADOS!!")
+    await ctx.reply(f"NÃO PODE GÍRIAS, {nome}! VOCÊS ESTÃO SENDO AVALIADOS!!!")
 
 bot.run(os.getenv("DISCORD_TOKEN"))
